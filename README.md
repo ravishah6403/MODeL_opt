@@ -1,5 +1,5 @@
 # MODeL
-Code for MODeL optimiser used in DA 442 presentation.
+Code for MODeL optimiser used in DA 422 presentation.
 
 ## Quickstart
 ### Setup
