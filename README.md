@@ -1,4 +1,5 @@
 # MODeL
+Code for MODeL optimiser used in DA 442 presentation.
 
 ## Quickstart
 ### Setup
@@ -45,3 +46,4 @@ python gpu_memory_compare.py
 ```
 
 ## Citation
+Steiner, B., Elhoushi, M., Kahn, J., & Hegarty, J. (2023). MODeL: Memory Optimizations for Deep Learning (ICML 2023). GitHub. https://github.com/facebookresearch/model_opt
